@@ -202,9 +202,9 @@ The Health tab's test map needs the call graph, so it covers Python and (with `[
 other languages are never counted as untested. The safety check reads Python from its syntax
 tree and JavaScript/TypeScript by pattern, and looks for secrets in every text file.
 
-## Honest limits
+## ToDo
 
-Analysis is static. Dynamic imports, reflection and framework magic can make a used file look
+Analysis is static. Dynamic imports, reflection and framework can make a used file look
 "possibly unused" and can hide calls, so treat those labels as places to look, not verdicts. Calls
 into code outside the repository produce no link. Copy-paste detection finds identical bodies, not
 renamed ones. Name-based explanations are conventions ("`get_x` gets x") and are labelled as guesses.
